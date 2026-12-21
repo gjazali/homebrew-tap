@@ -1,24 +1,24 @@
 class Prison < Formula
   desc "Run processes in a per-project micro-VM, isolated from your machine"
   homepage "https://github.com/gjazali/prison"
-  version "1.0.0"
+  version "1.0.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/gjazali/prison/releases/download/v1.0.0/prison-v1.0.0-darwin-arm64.tar.gz"
-      sha256 "d55371fb761e904d01de0e7d5cfd525806daeda78ed15b3802e98f7e2debdf0a"
+      url "https://github.com/gjazali/prison/releases/download/v1.0.1/prison-v1.0.1-darwin-arm64.tar.gz"
+      sha256 "6750b543f16f11eb4ebd50e3981386ce1e2d5c893736c13c24495be309edabc1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gjazali/prison/releases/download/v1.0.0/prison-v1.0.0-linux-amd64.tar.gz"
-      sha256 "706e72ce33b76c9dce13df2befbadfe123a9e67aff7499ada450155435e9d85f"
+      url "https://github.com/gjazali/prison/releases/download/v1.0.1/prison-v1.0.1-linux-amd64.tar.gz"
+      sha256 "b3422997cface62e1a203883cd2cbd32133e0a88716dd24da8ce952970fcd71b"
     end
     on_arm do
-      url "https://github.com/gjazali/prison/releases/download/v1.0.0/prison-v1.0.0-linux-arm64.tar.gz"
-      sha256 "34ffbcb73cf153cff7474601e789c89c98b366eb96bb104ae2dc5a20ffbfc0f4"
+      url "https://github.com/gjazali/prison/releases/download/v1.0.1/prison-v1.0.1-linux-arm64.tar.gz"
+      sha256 "2845e3f4657b777a350abebe8b5b62f605b4e621b0d19e194029f2b4e7f9fb67"
     end
   end
 
